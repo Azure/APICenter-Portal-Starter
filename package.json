@@ -60,7 +60,7 @@
         "eslint-plugin-react": "7.37.2",
         "eslint-plugin-react-hooks": "5.1.0",
         "eslint-plugin-storybook": "0.11.1",
-        "jsdom": "^26.1.0",
+        "jsdom": "^31.3.0",
         "prettier": "3.4.2",
         "sass-embedded": "1.83.0",
         "stylelint": "16.13.2",
